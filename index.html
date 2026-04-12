@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fitts Law Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <div id="experimentUI">
+
+  <h2>🖱️ Fitts Law Interactive Lab</h2>
+
+  <div class="stats-bar">
+    <div>⏱️ Time: <span id="time">0</span> ms</div>
+    <div>📏 Distance: <span id="distance">0</span> px</div>
+    <div>🎯 ID: <span id="id">0</span></div>
+    <div>✔️ Score: <span id="score">0</span></div>
+  </div>
+
+
+  <div id="gameArea"></div>
+
+  
+  <div class="buttons">
+    <button onclick="startGame()">Start</button>
+    <button onclick="endGame()">End</button>
+    <button onclick="resetGame()">Reset</button>
+  </div>
+
+</div>
+
+  <!-- RESULT PANEL (hidden initially) -->
+  <div id="resultPanel" class="hidden">
+
+    <h3>📊 Final Results</h3>
+
+    <div class="final-stats">
+      <p>⏱️ Total Time: <span id="totalTime"></span> ms</p>
+      <p>📏 Total Distance: <span id="totalDistance"></span> px</p>
+      <p>🎯 Total Score: <span id="finalScore"></span></p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Time</th>
+          <th>Distance</th>
+          <th>Size</th>
+          <th>ID</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <button onclick="acknowledge()">OK</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
