@@ -17,23 +17,6 @@ Users interact with randomly generated targets by clicking them. The application
 - **Final Results:** Displays total time, total distance, final score, and a detailed experiment table.
 - **Game Controls:** Provides Start, End, Reset, and OK buttons to manage the experiment.
 
-## 🧮 Fitts's Law Formula
-
-The application uses the Shannon formulation of Fitts's Law:
-
-**Index of Difficulty (ID):**
-
-\[
-ID = \log_2\left(\frac{D}{W}+1\right)
-\]
-
-Where:
-- **D:** Distance between the previous target position and the current target position (pixels).
-- **W:** Width or size of the current target (pixels).
-- **ID:** Index of Difficulty, measured in bits.
-
-A higher ID indicates a more difficult movement because the target is relatively smaller or farther away.
-
 ## ⚙️ How It Works
 
 1. Click the **Start** button to begin the experiment.
@@ -68,9 +51,10 @@ The experiment records the following information for each successful click:
 
 ## 🚀 How to Run the Project
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code or another code editor.
-3. Open `index.html` in any modern web browser.
-4. Click **Start** to begin the experiment.
+1. Clone this repository:
+   `git clone https://github.com/wajeeha-batool2005/Motor-Movement-Fitts-Law`
+3. Open the project folder.
+4. Open `index.html` in any modern web browser.
+5. Click **Start** to begin the experiment.
 
 No additional software installation or server configuration is required.
